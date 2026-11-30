@@ -137,7 +137,7 @@ This project is assembled from mpv, uosc, community mpv scripts, bundled shader 
 | [Anime4K](https://github.com/bloc97/Anime4K) | Anime upscaling and restoration | [MIT](https://github.com/bloc97/Anime4K/blob/master/LICENSE) |
 | [ACNet](https://github.com/TianZerL/ACNetGLSL) | Lightweight anime upscaler | [MIT](https://github.com/TianZerL/ACNetGLSL/blob/master/LICENSE) |
 | [FSRCNNX](https://github.com/igv/FSRCNN-TensorFlow) | High quality prescaler for live-action content | [GPL-3](https://github.com/igv/FSRCNN-TensorFlow/blob/master/LICENSE), [MIT](https://github.com/igv/FSRCNN-TensorFlow/blob/master/LICENSE.MIT) |
-| [FidelityFX](https://gist.github.com/agyild/82219c545228d70c5604f865ce0b0ce5) | AMD FFX FSR 2.0 | MIT |
+| [FidelityFX](https://gist.github.com/agyild/82219c545228d70c5604f865ce0b0ce5) | AMD FSR 1.0.2 | MIT |
 | [Nvidia Image Scaling](https://gist.github.com/agyild/7e8951915b2bf24526a9343d951db214) | DLSS-like upscaler and sharpener | MIT |
 | [SGSR v1](https://gist.github.com/agyild/7715b6b1f38427839d58f80884902cab) | Qualcomm Game Super Resolution | BSD-3-Clause |
 
