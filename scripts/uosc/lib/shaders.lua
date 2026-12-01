@@ -50,9 +50,9 @@ local shader_presets = {
 	{ id = "fsrcnnx", title = "FSRCNNX_x2", hint = "TensorFlow Fast Super-Resolution CNN",     shaders = { "FSRCNNX_x2_8-0-4-1.glsl" } },
 	{
 		id = 'fsr',
-		title = 'AMD FidelityFX',
-		hint = 'AMD FSR 2.0',
-		shaders = { 'FSR.glsl', 'CAS-scaled.glsl' },
+		title = 'AMD FSR Upscaling',
+		hint = 'FSR 1.0.2',
+		shaders = { 'FSR.glsl' },
 	},
 	{
 		id = 'nv',
